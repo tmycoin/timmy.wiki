@@ -1,4 +1,4 @@
-#### Timmy (TMY)
+<b>Timmy (TMY)</b>
 
 hey timmy what is your settings?
 
