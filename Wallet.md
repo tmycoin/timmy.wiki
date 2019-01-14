@@ -11,6 +11,7 @@
 
 ##### Start 
 
+``` SH
 ./walletd 
   --container-file=/home/wallets 
   --container-password=pass 
@@ -20,3 +21,4 @@
   --rpc-password=pass 
   --daemon-address=127.0.0.1 
   --daemon-port=1303
+```
