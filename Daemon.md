@@ -9,4 +9,4 @@
 
 ### Timmy-2
 
-    ./timmycoind
+    ./timmycoind --enable-blockchain-indexes
