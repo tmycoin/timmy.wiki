@@ -4,8 +4,8 @@
 
 ``` SH
 ./walletd 
-  --container-file=/home/wallets 
-  --container-password=pass
+  --container-file=test
+  --container-password=test
   --generate-container
 ```
 
@@ -13,12 +13,12 @@
 
 ``` SH
 ./walletd 
-  --container-file=/home/wallets 
-  --container-password=pass 
+  --container-file=test
+  --container-password=test 
   --bind-address=0.0.0.0
   --bind-port=8070 
-  --rpc-user=timmy 
-  --rpc-password=pass 
+  --rpc-user=test
+  --rpc-password=test 
   --daemon-address=127.0.0.1 
   --daemon-port=1303
 ```
