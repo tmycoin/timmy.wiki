@@ -22,3 +22,9 @@
   --daemon-address=127.0.0.1 
   --daemon-port=1303
 ```
+
+#### Curl Request Example
+
+```
+curl -s -u test:test -X POST http://127.0.0.1:8070/json_rpc -H 'Content-Type: application/json-rpc' -d '{"jsonrpc": "2.0", "id": "test", "method": "getAddresses", "params": { }}'
+```
