@@ -2,6 +2,13 @@
 
 For the use of a wallet api, the daemons must first work.
 
+## Nodes
+
+There are two nodes currently. They can be used.
+
+    timmy-1.timmycoin.net
+    timmy-2.timmycoin.net
+
 ### Creating new premise wallet 
 
 The first wallet stores all the wallets. And it opens on api.
