@@ -1,27 +1,36 @@
-#### Wallet
+### Wallet
 
-##### Generate 
+For the use of a wallet api, the daemons must first work.
 
-``` SH
-./walletd 
-  --container-file=test
-  --container-password=test
-  --generate-container
-```
+### Creating new premise wallet 
 
-##### Start 
+The first wallet stores all the wallets. And it opens on api.
 
 ``` SH
-./walletd 
-  --container-file=test
-  --container-password=test 
-  --bind-address=0.0.0.0
-  --bind-port=8070 
-  --rpc-user=test
-  --rpc-password=test 
-  --daemon-address=127.0.0.1 
-  --daemon-port=1303
+./walletd --container-file=test --container-password=test --generate-container
 ```
+
+##### Start Rpc Api
+
+Opens rpc api for wallet creation, transfer, and other operations.
+
+**NOT: If it works as follows, everyone can use it.**
+
+``` SH
+./walletd --container-file=test --container-password=test --daemon-address=timmy-1.timmycoin.net --daemon-port=1303
+```
+
+If you only want to use the app then you will need to add the user: password.
+
+    --rpc-user=test 
+    --rpc-password=test
+
+
+If you want to open the api out, then you need to add bind-ip.
+
+    --bind-address=0.0.0.0
+    --bind-port=8070 
+
 
 #### Curl Request Example
 
